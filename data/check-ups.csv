@@ -1,0 +1,11 @@
+package_en,package_ru,price_vnd,items,doctors_en,doctors_ru
+Men's basic check-up,Базовое обследование для мужчин,2080000,22,General physician,Терапевт
+Women's basic check-up,Базовое обследование для женщин,2330000,24,"General physician, Gynecologist","Терапевт, Гинеколог"
+Basic heart screening,Базовый скрининг сердечно-сосудистой системы,990000,10,Cardiologist,Кардиолог
+Men's extended check-up,Расширенное обследование для мужчин,3350000,29,General physician,Терапевт
+Women's extended check-up,Расширенное обследование для женщин,3640000,30,"General physician, Gynecologist","Терапевт, Гинеколог"
+Comprehensive cardiology check-up,Комплексное кардиологическое обследование,2500000,22,Cardiologist,Кардиолог
+Basic stroke screening,Базовый скрининг на инсульт,1430000,12,Neurologist,Невролог
+Extended stroke screening,Расширенный скрининг на инсульт,3360000,14,Neurologist,Невролог
+Men's sexual health & STI screening,Мужское сексуальное здоровье и скрининг ИППП,3965000,16,Urologist-andrologist,Уролог-андролог
+Women's sexual health & STI screening,Женское сексуальное здоровье и скрининг ИППП,3320000,9,Gynecologist,Гинеколог

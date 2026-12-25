@@ -1,0 +1,38 @@
+group_en,service_en,group_ru,service_ru,price_vnd,note_en,note_ru
+Exam and X-rays,"Exam, X-ray and consultation",Осмотр и снимки,"Осмотр, снимок и консультация",0,when booked in advance,при записи заранее
+Cleaning and gums,Cleaning,Чистка и дёсны,Чистка,300000,both jaws,обе челюсти
+Cleaning and gums,Air-flow,Чистка и дёсны,Air-flow,600000,both jaws,обе челюсти
+Cleaning and gums,"Cleaning, child",Чистка и дёсны,"Чистка, ребёнок",150000,,
+Cleaning and gums,Gum treatment,Чистка и дёсны,Лечение пародонта,200000,per tooth,за зуб
+Cleaning and gums,Gingivectomy,Чистка и дёсны,Гингивэктомия,500000,per tooth,за зуб
+Fillings,Composite filling,Пломбы,Композитная пломба,300000-500000,per tooth,за зуб
+Fillings,Aesthetic filling,Пломбы,Эстетическая пломба,500000-1000000,per tooth,за зуб
+Fillings,MTA therapeutic filling,Пломбы,Лечебная пломба MTA,1500000-2500000,per tooth,за зуб
+Fillings,"Composite filling, child",Пломбы,"Композитная пломба, ребёнок",150000,per tooth,за зуб
+Fillings,"Aesthetic filling, child",Пломбы,"Эстетическая пломба, ребёнок",500000-800000,per tooth,за зуб
+Root canals,Root canal treatment,Каналы,Лечение каналов,2000000-3000000,per tooth,за зуб
+Root canals,"Root canal treatment, child",Каналы,"Лечение каналов, ребёнок",500000,per tooth,за зуб
+Whitening,At-home kit,Отбеливание,Домашнее,2000000,both jaws,обе челюсти
+Whitening,In-office,Отбеливание,В кабинете,3000000,both jaws,обе челюсти
+Whitening,Combo: in-office + at home,Отбеливание,Комбо: кабинет + дома,4000000,both jaws,обе челюсти
+Crowns and veneers,Zirconia crown,Коронки и виниры,"Коронка, цирконий",,per tooth,за зуб
+Crowns and veneers,Emax veneer,Коронки и виниры,Винир Emax,,per tooth,за зуб
+Implants,"BioTem implant, Korea",Импланты,"Имплант BioTem, Корея",5500000,crown not included,без коронки
+Implants,"Hiossen implant, USA",Импланты,"Имплант Hiossen, США",16500000,crown not included,без коронки
+Implants,"ETK implant, France",Импланты,"Имплант ETK, Франция",23000000,crown not included,без коронки
+Implants,"Neodent implant, Switzerland",Импланты,"Имплант Neodent, Швейцария",31000000,crown not included,без коронки
+Implants,Closed sinus lift,Импланты,Синус-лифт закрытый,6000000,,
+Implants,Open sinus lift,Импланты,Синус-лифт открытый,10000000,,
+Implants,Bone graft,Импланты,Костная пластика,5000000,,
+Implants,Membrane,Импланты,Мембрана,5000000,,
+Extractions,Regular tooth,Удаление,Обычный зуб,500000,per tooth,за зуб
+Extractions,Upper wisdom tooth,Удаление,Мудрости верхний,1000000-1500000,per tooth,за зуб
+Extractions,Lower wisdom tooth,Удаление,Мудрости нижний,1500000-3000000,per tooth,за зуб
+Extractions,"Complex, with sectioning and PRF",Удаление,"Сложное, с распилом и PRF",3000000,per tooth,за зуб
+Extractions,"Baby tooth, with injection",Удаление,"Молочный зуб, с уколом",200000,per tooth,за зуб
+Removable dentures,Vietnamese tooth,Съёмные протезы,Зуб вьетнамский,500000,per tooth,за зуб
+Removable dentures,Japanese tooth,Съёмные протезы,Зуб японский,800000,per tooth,за зуб
+Removable dentures,American tooth,Съёмные протезы,Зуб американский,1000000,per tooth,за зуб
+Removable dentures,Flexible denture,Съёмные протезы,Гибкий протез,1500000,per jaw,за челюсть
+Removable dentures,Denture on a titanium frame,Съёмные протезы,Протез на титановом каркасе,3000000,per jaw,за челюсть
+Braces,"Damon braces, from",Брекеты,"Брекеты Damon, от",14990000,per jaw,за челюсть
