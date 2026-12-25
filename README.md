@@ -442,15 +442,101 @@ Full contents of every package: [check-ups.md](check-ups.md)
 |---|---|---|
 | Damon braces, from | 14,990,000 ₫ | per jaw |
 
+## Doctors
+
+A hospital visit costs 150,000 ₫ for every doctor below. The Vietnamese name helps at the reception desk.
+
+**Adults**
+
+| Doctor | In Vietnamese |
+|---|---|
+| General physician | Nội tổng quát |
+| Gynecologist | Phụ khoa |
+| Gastroenterologist | Tiêu hóa |
+| Cardiologist | Tim mạch |
+| Neurologist | Thần kinh |
+| ENT | Tai Mũi Họng |
+| Dermatologist | Da liễu |
+| Eye doctor | Mắt |
+| Orthopedist | Cơ xương khớp (ngoại) |
+| Pulmonologist | Nội hô hấp |
+| Urologist-andrologist | Tiết niệu – Nam khoa |
+| Endocrinologist | Nội tiết |
+| Proctologist | Hậu môn trực tràng |
+| Surgeon | Ngoại tổng quát |
+| Rheumatologist | Nội cơ xương khớp |
+| Infectious disease doctor | Truyền nhiễm |
+| Nephrologist | Nội thận |
+| Hematologist | Huyết học |
+| Breast specialist | Khám vú (nhũ) |
+| Oncologist | Ung bướu |
+| Neurosurgeon | Ngoại thần kinh |
+| Maxillofacial surgeon | Răng Hàm Mặt |
+| Nutritionist | Dinh dưỡng |
+| Pregnancy care | Khám thai |
+
+**Children**
+
+| Doctor | In Vietnamese |
+|---|---|
+| Pediatrician | Nhi khoa |
+| Pediatric surgeon | Ngoại nhi |
+| Pediatric urologist | Nhi tiết niệu |
+| Pediatric gastroenterologist | Nhi tiêu hóa |
+| Pediatric pulmonologist | Nhi hô hấp |
+| Pediatric endocrinologist | Nhi nội tiết |
+| Pediatric neurologist | Nhi thần kinh |
+| Pediatric cardiologist | Nhi tim mạch |
+| Pediatric infectious disease doctor | Nhi truyền nhiễm |
+| Pediatric orthopedist | Nhi cơ xương khớp |
+
+## Useful Vietnamese phrases
+
+| English | Vietnamese |
+|---|---|
+| I need a doctor | Tôi cần gặp bác sĩ |
+| Please call an ambulance | Làm ơn gọi cấp cứu giúp tôi |
+| Emergency department | Cấp cứu |
+| Hospital | Bệnh viện |
+| Pharmacy | Nhà thuốc |
+| I have a fever | Tôi bị sốt |
+| My child has a fever | Con tôi bị sốt |
+| I have a stomach ache | Tôi bị đau bụng |
+| I am vomiting | Tôi bị nôn |
+| I have diarrhea | Tôi bị tiêu chảy |
+| I have chest pain | Tôi bị đau ngực |
+| I can't breathe well | Tôi bị khó thở |
+| I am allergic to ... | Tôi bị dị ứng với ... |
+| I am pregnant | Tôi đang mang thai |
+| Blood test | Xét nghiệm máu |
+| Ultrasound | Siêu âm |
+| X-ray | Chụp X-quang |
+| Invoice, please | Cho tôi xin hóa đơn |
+
+## Health guides
+
+- [How to see a doctor in Da Nang](guides/en/how-to-see-a-doctor.md)
+- [Food poisoning in Vietnam: what to do](guides/en/food-poisoning.md)
+- [Dengue in Da Nang: symptoms and what to do](guides/en/dengue.md)
+- [Leptospirosis after a downpour](guides/en/leptospirosis.md)
+- [Tomcat beetle: why you shouldn't crush it](guides/en/tomcat-beetle.md)
+- [Is ice safe in Vietnam?](guides/en/ice.md)
+- [Expat first aid kit in Da Nang](guides/en/first-aid-kit.md)
+- [Abdominal ultrasound in Da Nang](guides/en/abdominal-ultrasound.md)
+- [Pregnancy in Da Nang: hCG, gynecologist, ultrasound](guides/en/pregnancy-test-hcg.md)
+- [Sinuses: ENT and CT in Da Nang](guides/en/sinus-ent-ct.md)
+
 ## Data files
 
 The same prices as CSV (English and Russian):
 
+- [data/doctors.csv](data/doctors.csv)
 - [data/check-ups.csv](data/check-ups.csv)
 - [data/lab-tests.csv](data/lab-tests.csv)
 - [data/ultrasound.csv](data/ultrasound.csv)
 - [data/home-visit.csv](data/home-visit.csv)
 - [data/dentistry.csv](data/dentistry.csv)
+- [data/phrases.csv](data/phrases.csv)
 
 ## Who maintains this
 

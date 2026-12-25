@@ -442,15 +442,101 @@
 |---|---|---|
 | Брекеты Damon, от | 14 990 000 ₫ | за челюсть |
 
+## Врачи
+
+Приём любого врача из списка в больнице — 150 000 ₫. Название по-вьетнамски пригодится в регистратуре.
+
+**Взрослые**
+
+| Врач | По-вьетнамски |
+|---|---|
+| Терапевт | Nội tổng quát |
+| Гинеколог | Phụ khoa |
+| Гастроэнтеролог | Tiêu hóa |
+| Кардиолог | Tim mạch |
+| Невролог | Thần kinh |
+| ЛОР | Tai Mũi Họng |
+| Дерматолог | Da liễu |
+| Офтальмолог | Mắt |
+| Травматолог-ортопед | Cơ xương khớp (ngoại) |
+| Пульмонолог | Nội hô hấp |
+| Уролог-андролог | Tiết niệu – Nam khoa |
+| Эндокринолог | Nội tiết |
+| Проктолог | Hậu môn trực tràng |
+| Хирург | Ngoại tổng quát |
+| Ревматолог | Nội cơ xương khớp |
+| Инфекционист | Truyền nhiễm |
+| Нефролог | Nội thận |
+| Гематолог | Huyết học |
+| Маммолог | Khám vú (nhũ) |
+| Онколог | Ung bướu |
+| Нейрохирург | Ngoại thần kinh |
+| Челюстно-лицевой хирург | Răng Hàm Mặt |
+| Диетолог | Dinh dưỡng |
+| Ведение беременности | Khám thai |
+
+**Дети**
+
+| Врач | По-вьетнамски |
+|---|---|
+| Педиатр | Nhi khoa |
+| Детский хирург | Ngoại nhi |
+| Детский уролог | Nhi tiết niệu |
+| Детский гастроэнтеролог | Nhi tiêu hóa |
+| Детский пульмонолог | Nhi hô hấp |
+| Детский эндокринолог | Nhi nội tiết |
+| Детский невролог | Nhi thần kinh |
+| Детский кардиолог | Nhi tim mạch |
+| Детский инфекционист | Nhi truyền nhiễm |
+| Детский ортопед | Nhi cơ xương khớp |
+
+## Полезные фразы на вьетнамском
+
+| По-русски | По-вьетнамски |
+|---|---|
+| Мне нужен врач | Tôi cần gặp bác sĩ |
+| Вызовите скорую, пожалуйста | Làm ơn gọi cấp cứu giúp tôi |
+| Приёмное отделение (неотложка) | Cấp cứu |
+| Больница | Bệnh viện |
+| Аптека | Nhà thuốc |
+| У меня температура | Tôi bị sốt |
+| У моего ребёнка температура | Con tôi bị sốt |
+| У меня болит живот | Tôi bị đau bụng |
+| Меня рвёт | Tôi bị nôn |
+| У меня понос | Tôi bị tiêu chảy |
+| У меня боль в груди | Tôi bị đau ngực |
+| Мне трудно дышать | Tôi bị khó thở |
+| У меня аллергия на ... | Tôi bị dị ứng với ... |
+| Я беременна | Tôi đang mang thai |
+| Анализ крови | Xét nghiệm máu |
+| УЗИ | Siêu âm |
+| Рентген | Chụp X-quang |
+| Счёт, пожалуйста | Cho tôi xin hóa đơn |
+
+## Памятки
+
+- [Как попасть к врачу в Дананге](guides/ru/how-to-see-a-doctor.md)
+- [Отравление во Вьетнаме: что делать](guides/ru/food-poisoning.md)
+- [Денге в Дананге: симптомы и что делать](guides/ru/dengue.md)
+- [Лептоспироз после ливня](guides/ru/leptospirosis.md)
+- [Жук Томкат: почему его нельзя давить](guides/ru/tomcat-beetle.md)
+- [Лёд в напитках: какой безопасный](guides/ru/ice.md)
+- [Аптечка экспата в Дананге](guides/ru/first-aid-kit.md)
+- [УЗИ брюшной полости в Дананге](guides/ru/abdominal-ultrasound.md)
+- [Беременность в Дананге: ХГЧ, гинеколог, УЗИ](guides/ru/pregnancy-test-hcg.md)
+- [Пазухи носа: ЛОР и КТ в Дананге](guides/ru/sinus-ent-ct.md)
+
 ## Файлы с данными
 
 Те же цены в CSV (на русском и английском):
 
+- [data/doctors.csv](data/doctors.csv)
 - [data/check-ups.csv](data/check-ups.csv)
 - [data/lab-tests.csv](data/lab-tests.csv)
 - [data/ultrasound.csv](data/ultrasound.csv)
 - [data/home-visit.csv](data/home-visit.csv)
 - [data/dentistry.csv](data/dentistry.csv)
+- [data/phrases.csv](data/phrases.csv)
 
 ## Кто ведёт справочник
 
