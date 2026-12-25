@@ -1,0 +1,35 @@
+doctor_en,doctor_ru,doctor_vi,patients,price_vnd
+General physician,Терапевт,Nội tổng quát,adults,150000
+Gynecologist,Гинеколог,Phụ khoa,adults,150000
+Gastroenterologist,Гастроэнтеролог,Tiêu hóa,adults,150000
+Cardiologist,Кардиолог,Tim mạch,adults,150000
+Neurologist,Невролог,Thần kinh,adults,150000
+ENT,ЛОР,Tai Mũi Họng,adults,150000
+Dermatologist,Дерматолог,Da liễu,adults,150000
+Eye doctor,Офтальмолог,Mắt,adults,150000
+Orthopedist,Травматолог-ортопед,Cơ xương khớp (ngoại),adults,150000
+Pulmonologist,Пульмонолог,Nội hô hấp,adults,150000
+Urologist-andrologist,Уролог-андролог,Tiết niệu – Nam khoa,adults,150000
+Endocrinologist,Эндокринолог,Nội tiết,adults,150000
+Proctologist,Проктолог,Hậu môn trực tràng,adults,150000
+Surgeon,Хирург,Ngoại tổng quát,adults,150000
+Rheumatologist,Ревматолог,Nội cơ xương khớp,adults,150000
+Infectious disease doctor,Инфекционист,Truyền nhiễm,adults,150000
+Nephrologist,Нефролог,Nội thận,adults,150000
+Hematologist,Гематолог,Huyết học,adults,150000
+Breast specialist,Маммолог,Khám vú (nhũ),adults,150000
+Oncologist,Онколог,Ung bướu,adults,150000
+Neurosurgeon,Нейрохирург,Ngoại thần kinh,adults,150000
+Maxillofacial surgeon,Челюстно-лицевой хирург,Răng Hàm Mặt,adults,150000
+Nutritionist,Диетолог,Dinh dưỡng,adults,150000
+Pregnancy care,Ведение беременности,Khám thai,adults,150000
+Pediatrician,Педиатр,Nhi khoa,children,150000
+Pediatric surgeon,Детский хирург,Ngoại nhi,children,150000
+Pediatric urologist,Детский уролог,Nhi tiết niệu,children,150000
+Pediatric gastroenterologist,Детский гастроэнтеролог,Nhi tiêu hóa,children,150000
+Pediatric pulmonologist,Детский пульмонолог,Nhi hô hấp,children,150000
+Pediatric endocrinologist,Детский эндокринолог,Nhi nội tiết,children,150000
+Pediatric neurologist,Детский невролог,Nhi thần kinh,children,150000
+Pediatric cardiologist,Детский кардиолог,Nhi tim mạch,children,150000
+Pediatric infectious disease doctor,Детский инфекционист,Nhi truyền nhiễm,children,150000
+Pediatric orthopedist,Детский ортопед,Nhi cơ xương khớp,children,150000
